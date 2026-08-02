@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste</title>
+    <style>
+        body{
+            background-color: black;
+            color: white;
+            font: normal 20pt Arial;
+        }
+    </style>
+</head>
+<body>
+    <h1>Olá, Mundo!</h1>
+    <p>Tudo bom?</p>
+    <script>
+        var nome = window.prompt('Qual é seu nome?') //Vai perguntar o nome do usuário e armazenar na variável nome
+        window.alert('Olá, é um grande prazer te conhecer, ' + nome + '!') // Concatenação da variável nome com a mensagem de alerta
+
+        var n1 = window.prompt('Digite um número:') // É possível fazer Number(window.prompt('Digite um número:')) para converter o valor digitado em número, mas nesse caso vamos usar parseInt() na linha 11
+        var n2 = window.prompt('Digite outro número:')
+        var s = parseInt(n1) + parseInt(n2) // Vai somar os dois números e armazenar na variável s
+        window.alert(`A soma entre ${n1} e ${n2} é igual a ${s}`) // Concatenação das variáveis n1, n2 e s com a mensagem
+
+        
+    </script>
+</body>
+</html>
